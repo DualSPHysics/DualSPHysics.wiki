@@ -1,13 +1,24 @@
 <h1 align="center">
-  <br>
-  <a href="http://dual.sphysics.org/"><img src="http://design.sphysics.org/img/logo_dualsphysics.png" alt="DualSPHysics" width="300"></a>
+  <a href="https://dual.sphysics.org/">
+    <img src="https://dual.sphysics.org/wp-content/uploads/logos/dualsphysics.png" alt="DualSPHysics" width="300">
+  </a>
 </h1>
 
-<h4 align="center"><a href="https://www.dual.sphysics.org" target="_blank">DualSPHysics</a> is based on the Smoothed Particle Hydrodynamics model named <a href="https://http://www.sphysics.org" target="_blank">SPHysics</a>.</h4>
+<h4 align="center"><a href="https://dual.sphysics.org/">DualSPHysics</a> is based on the Smoothed Particle Hydrodynamics model named <a href="https://www.sphysics.org/">SPHysics</a>.</h4>
 
-<h4 align="center">The code is developed to study free-surface flow phenomena where Eulerian methods can be difficult to apply, such as waves or impact of dam-breaks on off-shore structures. DualSPHysics is a set of C++, <a href="https://developer.nvidia.com/cuda-zone" target="_blank">CUDA</a> and Java codes designed to deal with real-life engineering problems.</h4>
+<h4 align="center">The code is developed to study free-surface flow phenomena where Eulerian methods can be difficult to apply, such as waves or impact of dam-breaks on offshore structures. DualSPHysics is a set of C++, <a href="https://developer.nvidia.com/cuda-zone">CUDA</a> and Java codes designed to deal with real-life engineering problems.</h4>
 
+---
 
+# 📖 DualSPHysics Documentation
+
+> [!IMPORTANT]
+> The official DualSPHysics documentation has moved to a new website.
+>
+> **[https://dualsphysics.github.io/docs/](https://dualsphysics.github.io/docs/)**
+>
+> This wiki is no longer maintained. All documentation and future updates are available on the new website.
+<!--
 ## Table of Contents
 <div>
     <ul>
@@ -103,3 +114,4 @@
 
 ## Suggestions and errors in the Wiki
 If you have suggestions (a new section, corrections or contributions) please notify it using the [ISSUES section of the repository](https://github.com/DualSPHysics/DualSPHysics/issues). Please include something like [WIKI] into the title to help us to prioritize the work.
+-->
